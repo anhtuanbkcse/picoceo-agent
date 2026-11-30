@@ -1,0 +1,33 @@
+{
+  "hosting": {
+    "site": "picoceo-agent",
+    "public": "web",
+    "ignore": [
+      "**/*.test.mjs",
+      "**/node_modules/**",
+      "README.md",
+      "firebase-config.example.js"
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Permissions-Policy",
+            "value": "microphone=(self)"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Local Firebase web config (copy from web/firebase-config.example.js)
+web/firebase-config.js
+# Flutter / Android build output and local settings
+flutter/.dart_tool/
+flutter/build/
+flutter/.flutter-plugins-dependencies
+flutter/android/.gradle/
+flutter/android/local.properties
+flutter/android/app/google-services.json
+flutter/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+*.iml
+.idea/
+node_modules/
+.DS_Store

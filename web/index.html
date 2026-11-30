@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="PICOCEO Agent — a customer-facing AI employee that runs on-device with Firebase AI Logic hybrid inference and reports to your PicoCEO company.">
+  <title>PICOCEO Agent</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="32" height="32">
+      <div class="brand-text">
+        <span class="brand-name">PICOCEO Agent</span>
+        <span class="brand-sub" id="who">Not paired</span>
+      </div>
+    </div>
+    <div class="status">
+      <button class="pill" id="pill-net" type="button" title="Connection to the company"><span class="dot"></span><span class="lbl">…</span></button>
+      <button class="pill" id="pill-outbox" type="button" title="Events waiting to be sent" hidden><span class="lbl"></span></button>
+      <button class="pill" id="pill-ai" type="button" title="Where the AI runs"><span class="dot"></span><span class="lbl">AI…</span></button>
+      <button class="icon-btn" id="open-drawer" type="button" aria-label="Settings and outbox">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+  <div id="tasks" class="tasks" aria-live="polite"></div>
+  <main id="view" class="main"></main>
+
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-label="Settings">
+    <div class="drawer-head">
+      <h2>Agent</h2>
+      <button class="icon-btn" id="close-drawer" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
