@@ -1,5 +1,7 @@
 # PICOCEO Agent — customer-facing AI employees, on-device first
 
+![PICOCEO Agent: AI employees that face your customers, on Firebase AI Logic hybrid inference](docs/media/banner-1920x1080.jpg)
+
 **#BuildHybridAI 2026 entry.** [PicoCEO](https://picoceo.com) runs a small company with AI
 roles. PICOCEO Agent gives that company **employees that face customers**: a front-desk
 tablet, a phone that takes restaurant orders, a secretary that sits in your meetings.
@@ -34,6 +36,17 @@ The **company chooses the face** in the PicoCEO console (Simple mode → Agents 
 Face): Friendly, Orb, Robot, Minimal, or its own photo or mascot, in any color. Paired
 devices pick the change up from their inbox and redraw the face without interrupting a
 conversation. In the mock company, type `face robot #f59e0b`.
+
+![The company picks its agent's face: Friendly, Orb, Robot, Minimal, any color](docs/media/faces.png)
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Front desk in voice mode](docs/media/gallery-01-front-desk.jpg) | ![Answers from Firebase AI Logic](docs/media/gallery-02-hybrid-answer.jpg) |
+| ![A lead, sent to the company](docs/media/gallery-03-lead.jpg) | ![Hybrid policy](docs/media/gallery-04-hybrid-policy.jpg) |
+| ![Order taker](docs/media/gallery-05-orders.jpg) | ![Meeting secretary, on-device only](docs/media/gallery-06-secretary-on-device.jpg) |
+| ![Managed from the PicoCEO console](docs/media/gallery-07-console-face.jpg) | ![Part of PicoCEO](docs/media/gallery-08-picoceo.jpg) |
 
 ## Android app
 
