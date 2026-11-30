@@ -12,3 +12,4 @@ flutter/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.j
 .idea/
 node_modules/
 .DS_Store
+.firebase/
