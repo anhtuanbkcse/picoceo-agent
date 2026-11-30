@@ -35,6 +35,18 @@ Face): Friendly, Orb, Robot, Minimal, or its own photo or mascot, in any color. 
 devices pick the change up from their inbox and redraw the face without interrupting a
 conversation. In the mock company, type `face robot #f59e0b`.
 
+## Android app
+
+A ready-to-install build is in [`releases/`](releases/):
+[`picoceo-agent-0.1.0-android.apk`](releases/picoceo-agent-0.1.0-android.apk) (Android 8.0+,
+universal, sideload; SHA-256 in the `.sha256` file next to it). It is signed with a
+development key, so Android asks you to allow installs from your browser or file manager.
+
+Open it and pick a demo agent, or pair it with a PicoCEO company by scanning the QR code
+from the console. On devices with Gemini Nano (AICore) the hybrid model runs on the device
+through the native `firebase-ai-ondevice` bridge; elsewhere it uses Gemini in the cloud.
+Build it yourself with `cd flutter && flutter build apk --release`.
+
 ## Try it in two minutes (no Firebase needed)
 
 ```bash
